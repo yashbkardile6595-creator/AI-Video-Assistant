@@ -253,7 +253,7 @@ Edit the `source` and `language` variables at the top of `test.py` to point at y
 
 ---
 
-## 🙏 Credits
+
 
 Built with [Streamlit](https://streamlit.io/), [LangChain](https://www.langchain.com/), [ChromaDB](https://www.trychroma.com/), [OpenAI Whisper](https://github.com/openai/whisper), [Sarvam AI](https://www.sarvam.ai/), [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://ffmpeg.org/).
 
