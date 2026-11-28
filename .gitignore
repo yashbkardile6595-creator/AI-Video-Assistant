@@ -1,0 +1,16 @@
+﻿.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+vector_db/
+.cache/
+*.log
+*.pem
+.DS_Store
+
+.vscode/
+
+
+downloades/
+
